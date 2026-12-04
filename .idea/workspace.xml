@@ -4,8 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da29684a-2df5-4420-9d31-4ebc20d2dcd5" name="Changes" comment="Added Header and Footer">
-      <change afterPath="$PROJECT_DIR$/BestelPagina.drawio.html" afterDir="false" />
+    <list default="true" id="da29684a-2df5-4420-9d31-4ebc20d2dcd5" name="Changes" comment="Fixed Header and Footer">
+      <change afterPath="$PROJECT_DIR$/PayPage.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Winkelwagen.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/aboutus.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/Digital-Euro.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/Klarna.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/iDEAL_Wero.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/visa-and-mastercard-logojpg.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/winkelwagen.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Index.html" beforeDir="false" afterPath="$PROJECT_DIR$/Index.html" afterDir="false" />
     </list>
@@ -17,8 +25,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="HTML File" />
         <option value="CSS File" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -43,61 +51,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000000000003189" />
-      <entry key="MS500" value="1.0050203421373358" />
-      <entry key="S2" value="1.2746743606316349" />
-      <entry key="S5" value="1.7764628741900614" />
-      <entry key="S10" value="2.5369135718670424" />
-      <entry key="S30" value="5.553250426749229" />
-      <entry key="S60" value="9.784391131345757" />
-      <entry key="M2" value="16.64371951139178" />
-      <entry key="M5" value="29.08527561567459" />
-      <entry key="M10" value="38.208261124622574" />
-      <entry key="M15" value="43.34939240220074" />
-      <entry key="M30" value="58.591603097613536" />
-      <entry key="H1" value="87.19802999713212" />
-      <entry key="H2" value="119.00410910332405" />
-      <entry key="H4" value="143.32974325326666" />
-      <entry key="D1" value="169.8603563312335" />
-      <entry key="W1" value="175.10415599869327" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.000000006835305" />
+      <entry key="S30" value="1.0030076279384759" />
+      <entry key="S60" value="1.0775420677719363" />
+      <entry key="M2" value="1.3937869059688586" />
+      <entry key="M5" value="2.0453010846301627" />
+      <entry key="M10" value="2.5535971942136366" />
+      <entry key="M15" value="3.4405375941393688" />
+      <entry key="M30" value="12.495976652332638" />
+      <entry key="H1" value="40.952130280106445" />
+      <entry key="H2" value="80.69715071013071" />
+      <entry key="H4" value="116.04449896660482" />
+      <entry key="D1" value="319.77081958226665" />
+      <entry key="W1" value="678.1440227720562" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
-      <entry key="S10" value="6.517053963728388E-168" />
-      <entry key="S30" value="1.8678863097267258E-56" />
-      <entry key="S60" value="1.3667063729004557E-28" />
-      <entry key="M2" value="1.1690621766614703E-14" />
-      <entry key="M5" value="2.6738377094638713E-6" />
-      <entry key="M10" value="0.001635187362189384" />
-      <entry key="M15" value="0.013879644669775627" />
-      <entry key="M30" value="0.11781190376942238" />
-      <entry key="H1" value="0.3432373869050724" />
-      <entry key="H2" value="0.5858646489634547" />
-      <entry key="H4" value="0.7654179570427228" />
-      <entry key="D1" value="0.9564224780732116" />
-      <entry key="W1" value="0.9936551369248376" />
+      <entry key="S10" value="2.6433036620999186E-175" />
+      <entry key="S30" value="1.1519915428639511E-58" />
+      <entry key="S60" value="2.1720967660317753E-29" />
+      <entry key="M2" value="1.1371043271498848E-14" />
+      <entry key="M5" value="1.0346090689999219E-5" />
+      <entry key="M10" value="0.012721112993048848" />
+      <entry key="M15" value="0.14931305462587371" />
+      <entry key="M30" value="1.9395005862118306" />
+      <entry key="H1" value="7.416840322837647" />
+      <entry key="H2" value="14.798289985866079" />
+      <entry key="H4" value="21.048759076363265" />
+      <entry key="D1" value="32.72515644023444" />
+      <entry key="W1" value="43.75223080811801" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0014699675268791982" />
-      <entry key="MS500" value="0.27387025971054524" />
-      <entry key="S2" value="0.9548517526114009" />
-      <entry key="S5" value="1.609164760099049" />
-      <entry key="S10" value="2.4142321082173717" />
-      <entry key="S30" value="5.421904937504457" />
-      <entry key="S60" value="9.642916402509128" />
-      <entry key="M2" value="16.510160316248033" />
-      <entry key="M5" value="28.976522225041116" />
-      <entry key="M10" value="38.13039147114867" />
-      <entry key="M15" value="43.301558387896364" />
-      <entry key="M30" value="58.67188770421518" />
-      <entry key="H1" value="87.51914178309067" />
-      <entry key="H2" value="119.57740213454241" />
-      <entry key="H4" value="144.0883375634483" />
-      <entry key="D1" value="170.81554684786443" />
-      <entry key="W1" value="176.09763250383924" />
+      <entry key="MS100" value="0.4863274737061427" />
+      <entry key="MS500" value="0.8657365655196584" />
+      <entry key="S2" value="0.9645981845841383" />
+      <entry key="S5" value="0.9856859725588518" />
+      <entry key="S10" value="0.992817196220857" />
+      <entry key="S30" value="1.0005341204898692" />
+      <entry key="S60" value="1.0754006414630173" />
+      <entry key="M2" value="1.3908063443362102" />
+      <entry key="M5" value="2.0425523472632143" />
+      <entry key="M10" value="2.5643822945986225" />
+      <entry key="M15" value="3.5879125802191347" />
+      <entry key="M30" value="14.430942822355002" />
+      <entry key="H1" value="48.361120745592174" />
+      <entry key="H2" value="95.4876586158177" />
+      <entry key="H4" value="137.0876786024612" />
+      <entry key="D1" value="352.49399793201906" />
+      <entry key="W1" value="721.8957465969896" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -112,32 +120,40 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "DefaultHtmlFileTemplate": "HTML File",
-    "JavaScript Debug.Index.html.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "master",
-    "javascript.preferred.runtime.type.id": "node",
-    "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "C:/Users/mees/WebstormProjects/Informatica1",
-    "list.type.of.created.stylesheet": "CSS",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_interpreter_path": "C:/Users/mees/AppData/Roaming/JetBrains/WebStorm2026.2/node/versions/26.13.1/node",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "reference.settings.ide.settings.web.browsers",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;JavaScript Debug.Index.html.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/mees/WebstormProjects/Informatica1/media&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_interpreter_path&quot;: &quot;C:/Users/mees/AppData/Roaming/JetBrains/WebStorm2026.2/node/versions/26.13.1/node&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\mees\WebstormProjects\Informatica1\media" />
+      <recent name="C:\Users\mees\WebstormProjects\Informatica1" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -155,7 +171,10 @@
       <workItem from="1795003698062" duration="387000" />
       <workItem from="1795089451577" duration="658000" />
       <workItem from="1795522555067" duration="199000" />
-      <workItem from="1795523262260" duration="2960000" />
+      <workItem from="1795523262260" duration="4507000" />
+      <workItem from="1795697862884" duration="1077000" />
+      <workItem from="1796125144922" duration="4138000" />
+      <workItem from="1796211543036" duration="11809000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <option name="closed" value="true" />
@@ -173,7 +192,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795529500275</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Fixed Header and Footer">
+      <option name="closed" value="true" />
+      <created>1795534127784</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1795534127784</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -182,6 +209,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initial commit" />
     <MESSAGE value="Added Header and Footer" />
-    <option name="LAST_COMMIT_MESSAGE" value="Added Header and Footer" />
+    <MESSAGE value="Fixed Header and Footer" />
+    <option name="LAST_COMMIT_MESSAGE" value="Fixed Header and Footer" />
   </component>
 </project>

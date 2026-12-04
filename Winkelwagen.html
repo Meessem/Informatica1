@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+<header>
+    <h1><a href="index.html">Bestel Nu!</a></h1>
+
+</header>
+<main>
+    <h1>Prijs:€<span id="Prijs">0.00</span></h1>
+    <ul id="session-items-list"></ul>
+    <a href="PayPage.html">voeg toe en ga naar winkelwagen</a>
+</main>
+<footer>
+    <a href="aboutus.html">about us</a>
+</footer>
+<script>
+    const Paramenters = new URLSearchParams(window.location.search);
+    const NieuwItem = Paramenters.get('item');
+    if (NieuwItem == "null") {
+        if (sessionStorage.getItem("array") == null
+        ) {}else{
+            const arraySize = sessionStorage.getItem("array").length;
+            Prijs(arraySize)
+        }
+    }
+
+
+        if (sessionStorage.getItem("array") == null) {
+            console.log("1")
+            const Emptyarray = []
+            console.log("2")
+            sessionStorage.setItem("array", JSON.stringify(Emptyarray));
+            console.log("3")
+        } else {
+            console.log("4")
+            const array = JSON.parse(sessionStorage.getItem('array'));
+            console.log("5")
+            array.push(NieuwItem)
+            console.log("6")
+            sessionStorage.setItem("array", JSON.stringify(array));
+            console.log("7")
+        }
+        console.log("8")
+        const array = JSON.parse(sessionStorage.getItem('array'));
+        console.log("9")
+        array.forEach(item => {
+            console.log("10")
+            const NieuweLijstEnrty = document.createElement("li");
+            console.log("11")
+            NieuweLijstEnrty.textContent = item;
+            console.log("12")
+            const Lijst = document.getElementById("session-items-list");
+
+            Lijst.appendChild(NieuweLijstEnrty);
+            console.log("13")
+
+        })
+        Prijs(array.length)
+
+    function Prijs(arraySize) {
+        let Prijs = 0.0
+
+        if (arraySize > 0) {
+            Prijs = (arraySize * 995) / 100
+            document.getElementById("Prijs").textContent = Prijs.toFixed(2);
+        } else {
+            Prijs = 0
+            document.getElementById("Prijs").textContent = Prijs.toFixed(2);
+        }
+    }
+
+
+
+
+
+</script>
+<noscript>Your browser does not support JavaScript!</noscript>
+
+</body>
+</html>
+<style>
+    header {
+        background-color: #666;
+        padding: 20px;
+        text-align: center;
+        color: white;
+    }
+    main {
+        padding:20%
+    }
+    footer {
+        text-align: center;
+        padding: 20px;
+        background-color: DarkSalmon;
+        color: white;
+    }
+</style>
