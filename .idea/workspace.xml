@@ -4,16 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da29684a-2df5-4420-9d31-4ebc20d2dcd5" name="Changes" comment="Fixed Header and Footer">
-      <change afterPath="$PROJECT_DIR$/PayPage.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Winkelwagen.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/aboutus.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/media/Digital-Euro.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/media/Klarna.jpeg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/media/iDEAL_Wero.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/media/visa-and-mastercard-logojpg.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/media/winkelwagen.png" afterDir="false" />
+    <list default="true" id="da29684a-2df5-4420-9d31-4ebc20d2dcd5" name="Changes" comment="Added Images&#10;Added pizzas&#10;Added basic pricing system">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Index.html" beforeDir="false" afterPath="$PROJECT_DIR$/Index.html" afterDir="false" />
     </list>
@@ -51,61 +42,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.000000006835305" />
-      <entry key="S30" value="1.0030076279384759" />
-      <entry key="S60" value="1.0775420677719363" />
-      <entry key="M2" value="1.3937869059688586" />
-      <entry key="M5" value="2.0453010846301627" />
-      <entry key="M10" value="2.5535971942136366" />
-      <entry key="M15" value="3.4405375941393688" />
-      <entry key="M30" value="12.495976652332638" />
-      <entry key="H1" value="40.952130280106445" />
-      <entry key="H2" value="80.69715071013071" />
-      <entry key="H4" value="116.04449896660482" />
-      <entry key="D1" value="319.77081958226665" />
-      <entry key="W1" value="678.1440227720562" />
+      <entry key="MS100" value="1.0020788480126042" />
+      <entry key="MS500" value="1.2907800103869627" />
+      <entry key="S2" value="1.7343297732267335" />
+      <entry key="S5" value="1.8838050013085375" />
+      <entry key="S10" value="1.940120302163624" />
+      <entry key="S30" value="2.0069125701495025" />
+      <entry key="S60" value="2.5256745724679206" />
+      <entry key="M2" value="7.355080237472288" />
+      <entry key="M5" value="30.052809307892634" />
+      <entry key="M10" value="53.7128233278075" />
+      <entry key="M15" value="66.92907184032033" />
+      <entry key="M30" value="89.01579225009033" />
+      <entry key="H1" value="121.06242564458633" />
+      <entry key="H2" value="166.35040064262736" />
+      <entry key="H4" value="210.45981450384753" />
+      <entry key="D1" value="425.68390024455147" />
+      <entry key="W1" value="789.7970752785462" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="2.6433036620999186E-175" />
-      <entry key="S30" value="1.1519915428639511E-58" />
-      <entry key="S60" value="2.1720967660317753E-29" />
-      <entry key="M2" value="1.1371043271498848E-14" />
-      <entry key="M5" value="1.0346090689999219E-5" />
-      <entry key="M10" value="0.012721112993048848" />
-      <entry key="M15" value="0.14931305462587371" />
-      <entry key="M30" value="1.9395005862118306" />
-      <entry key="H1" value="7.416840322837647" />
-      <entry key="H2" value="14.798289985866079" />
-      <entry key="H4" value="21.048759076363265" />
-      <entry key="D1" value="32.72515644023444" />
-      <entry key="W1" value="43.75223080811801" />
+      <entry key="MS500" value="2.8275029778553914E-90" />
+      <entry key="S2" value="4.129937854236259E-23" />
+      <entry key="S5" value="1.2632719741241304E-9" />
+      <entry key="S10" value="4.5708800019437995E-5" />
+      <entry key="S30" value="0.055320715415835414" />
+      <entry key="S60" value="0.3315108924849189" />
+      <entry key="M2" value="0.8135728812289816" />
+      <entry key="M5" value="1.3953664193889375" />
+      <entry key="M10" value="1.6709489441875425" />
+      <entry key="M15" value="1.7900479940000995" />
+      <entry key="M30" value="2.5234248499819167" />
+      <entry key="H1" value="6.201166699204259" />
+      <entry key="H2" value="13.18579722249138" />
+      <entry key="H4" value="20.30953110592925" />
+      <entry key="D1" value="33.97535052085272" />
+      <entry key="W1" value="45.607725305062864" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.4863274737061427" />
-      <entry key="MS500" value="0.8657365655196584" />
-      <entry key="S2" value="0.9645981845841383" />
-      <entry key="S5" value="0.9856859725588518" />
-      <entry key="S10" value="0.992817196220857" />
-      <entry key="S30" value="1.0005341204898692" />
-      <entry key="S60" value="1.0754006414630173" />
-      <entry key="M2" value="1.3908063443362102" />
-      <entry key="M5" value="2.0425523472632143" />
-      <entry key="M10" value="2.5643822945986225" />
-      <entry key="M15" value="3.5879125802191347" />
-      <entry key="M30" value="14.430942822355002" />
-      <entry key="H1" value="48.361120745592174" />
-      <entry key="H2" value="95.4876586158177" />
-      <entry key="H4" value="137.0876786024612" />
-      <entry key="D1" value="352.49399793201906" />
-      <entry key="W1" value="721.8957465969896" />
+      <entry key="MS100" value="0.0027810276530641823" />
+      <entry key="MS500" value="0.5029826457655628" />
+      <entry key="S2" value="1.4112602906144371" />
+      <entry key="S5" value="1.7391441913844636" />
+      <entry key="S10" value="1.8649818927853472" />
+      <entry key="S30" value="2.0354897837474706" />
+      <entry key="S60" value="2.83968051508383" />
+      <entry key="M2" value="8.148364940761681" />
+      <entry key="M5" value="31.419515194812938" />
+      <entry key="M10" value="55.358462312211856" />
+      <entry key="M15" value="68.69822324048444" />
+      <entry key="M30" value="91.52484359309317" />
+      <entry key="H1" value="127.2518508114245" />
+      <entry key="H2" value="179.5264587057118" />
+      <entry key="H4" value="230.76250764185903" />
+      <entry key="D1" value="459.65697903168314" />
+      <entry key="W1" value="835.4042466505647" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -174,7 +165,7 @@
       <workItem from="1795523262260" duration="4507000" />
       <workItem from="1795697862884" duration="1077000" />
       <workItem from="1796125144922" duration="4138000" />
-      <workItem from="1796211543036" duration="11809000" />
+      <workItem from="1796211543036" duration="14085000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <option name="closed" value="true" />
@@ -200,7 +191,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795534127784</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Added Images&#10;Added pizzas&#10;Added basic pricing system">
+      <option name="closed" value="true" />
+      <created>1796384479296</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1796384479296</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -210,6 +209,7 @@
     <MESSAGE value="Initial commit" />
     <MESSAGE value="Added Header and Footer" />
     <MESSAGE value="Fixed Header and Footer" />
-    <option name="LAST_COMMIT_MESSAGE" value="Fixed Header and Footer" />
+    <MESSAGE value="Added Images&#10;Added pizzas&#10;Added basic pricing system" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added Images&#10;Added pizzas&#10;Added basic pricing system" />
   </component>
 </project>
