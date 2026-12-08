@@ -21,25 +21,27 @@
 <script>
     const Paramenters = new URLSearchParams(window.location.search);
     const NieuwItem = Paramenters.get('item');
+    console.log("Params:"+Paramenters+"NieuwItem:"+NieuwItem)
     if (NieuwItem == "null") {
         if (sessionStorage.getItem("array") == null
         ) {}else{
             const arraySize = sessionStorage.getItem("array").length;
             Prijs(arraySize)
         }
-    }
+    } else {console.log("Nieuwitem is not null")}
 
 
         if (sessionStorage.getItem("array") == null) {
             console.log("1")
             const Emptyarray = []
-            console.log("2")
+            Emptyarray.push(NieuwItem)
+            console.log("Array:"+JSON.stringify(Emptyarray))
             sessionStorage.setItem("array", JSON.stringify(Emptyarray));
             console.log("3")
         } else {
             console.log("4")
             const array = JSON.parse(sessionStorage.getItem('array'));
-            console.log("5")
+            console.log("Array:"+ array)
             array.push(NieuwItem)
             console.log("6")
             sessionStorage.setItem("array", JSON.stringify(array));

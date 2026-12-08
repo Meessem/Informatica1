@@ -10,36 +10,41 @@
     <a href="Winkelwagen.html?item=Null"><img src="media/Overig/winkelwagen.png" alt="Winkelwagen" width="50" ></a>
 </header>
 <main>
+    <div class="diamond-grid">
 
-    <div class="Margherita"> <a href="Winkelwagen.html?item=Pizza Margherita">Pizza Margherita</a><br> </div>
-    <div class="Hawai"> <a href="Winkelwagen.html?item=Pizza Hawwai">Pizza Hawai</a><br></div>
-    <div class="Pepperoni"><a href="Winkelwagen.html?item=   Pizza Pepperoni">Pizza Pepperoni</a><br></div>
-    <div class="Quattro Stagioni"><a href="Winkelwagen.html?item=Pizza Quattro Stagioni">Pizza Quattro Stagioni</a><br></div>
-    <div class="Quattro Formaggi"><a href="Winkelwagen.html?item=Pizza Quattro Formaggi">Pizza Quattro Formaggi</a><br></div>>
+        <div class="row">
+            <div class="diamond"><a href="Winkelwagen.html?item=Pizza Margherita"><img src="media/Pizzas/Margherita.jpg" alt="Pizza Margherita"></a></div>
+        </div>
 
-    <div class="Napoletana"><a href="Winkelwagen.html?item=Pizza Napoletana">Pizza Napoletana</a><br></div>
-    <div class="Marinara"><a href="Winkelwagen.html?item=Pizza Marinara">Pizza Marinara</a><br></div>
-    <div class="Capricciosa"><a href="Winkelwagen.html?itemPizza Capricciosa">Pizza Capricciosa</a><br></div>
-    <div class="Diavola"><a href="Winkelwagen.html?item=Pizza Diavola">Pizza Diavola</a><br></div>
-    <div class="Prosciutto e Funghi"><a href="Winkelwagen.html?item=Pizza Prosciutto e Funghi">Pizza Prosciutto e Funghi</a><br></div>
+        <div class="row">
+            <div class="diamond"><a href="Winkelwagen.html?item=Pizza Hawwai"><img src="media/Pizzas/Hawai.jpg" alt="Pizza Hawai"></a></div>
+            <div class="diamond"><a href="Winkelwagen.html?item=Pizza Pepperoni"><img src="media/Pizzas/Pepperoni.jpg" alt="Pizza Pepperoni"></a></div>
+        </div>
 
-    <div class="Calzone"><a href="Winkelwagen.html?item=Pizza Calzone">Pizza Calzone</a><br></div>
-    <div class="Chicago Deep-Dish"><a href="Winkelwagen.html?item=Chicago Deep-Dish">Chicago Deep-Dish</a><br></div>
-    <div class="Vegetariana"><a href="Winkelwagen.html?item=Pizza Vegetariana">Pizza Vegetariana</a><br></div>
-    <div class="BBQ Chicken"><a href="Winkelwagen.html?item=Pizza BBQ Chicken">Pizza BBQ Chicken</a><br></div>
-    <div class="Frutti di Mare"><a href="Winkelwagen.html?item=Pizza Frutti di Mare">Pizza Frutti di Mare</a><br></div>
+        <div class="row">
+            <div class="diamond"><a href="Winkelwagen.html?item=Pizza Quattro Stagioni"><img src="media/Pizzas/Quattro_Stagioni.jpg" alt="Pizza Quattro Stagioni"></a></div>
+            <div class="diamond"><a href="Winkelwagen.html?item=Pizza Quattro Formaggi"><img src="media/Pizzas/Pizza Quattro Formaggi.jpg" alt="Pizza Quattro Formaggi"></a></div>
+            <div class="diamond"><a href="Winkelwagen.html?item=Pizza Napoletana"><img src="media/Pizzas/Neapolitan.jpg" alt="Pizza Napoletana"></a></div>
+        </div>
 
+        <div class="row">
+            <div class="diamond"><a href="Winkelwagen.html?item=Pizza Marinara"><img src="media/Pizzas/marinara.jpg" alt="Pizza Marinara"></a></div>
+            <div class="diamond"><a href="Winkelwagen.html?item=Pizza Capricciosa"><img src="media/Pizzas/capricciosa.jpg" alt="Pizza Capricciosa"></a></div>
+            <div class="diamond"><a href="Winkelwagen.html?item=Pizza Diavola"><img src="media/Pizzas/Diavola.jpg" alt="Pizza Diavola"></a></div>
+            <div class="diamond"><a href="Winkelwagen.html?item=Pizza Prosciutto e Funghi"><img src="media/Pizzas/Prosciutto e Funghi.jpg" alt="Pizza Prosciutto e Funghi"></a></div>
+        </div>
 
+        <div class="row">
+            <div class="diamond"><a href="Winkelwagen.html?item=Pizza Calzone"><img src="media/Pizzas/calzone.jpg" alt="Pizza Calzone"></a></div>
+            <div class="diamond"><a href="Winkelwagen.html?item=Chicago Deep-Dish"><img src="media/Pizzas/Chicago Deep-Dish.jpg" alt="Chicago Deep-Dish"></a></div>
+            <div class="diamond"><a href="Winkelwagen.html?item=Pizza Vegetariana"><img src="media/Pizzas/Vegetarian.jpg" alt="Pizza Vegetariana"></a></div>
+        </div>
 
+        <div class="row"><div class="diamond"><a href="Winkelwagen.html?item=Pizza Frutti di Mare"><img src="media/Pizzas/frutti_di_mare.jpg" alt="Pizza Frutti di Mare"></a></div>
+            <div class="diamond"><a href="Winkelwagen.html?item=Pizza BBQ Chicken"><img src="media/Pizzas/BBQ.jpg" alt="Pizza BBQ chicken"></a></div>
+        </div>
 
-
-
-
-
-
-
-
-
+    </div>
 </main>
 <footer>
     <a href="aboutus.html">about us</a>
@@ -47,6 +52,8 @@
 </body>
 </html>
 <style>
+
+
     header {
     background-color: #666;
     padding: 20px;
@@ -54,7 +61,9 @@
     color: white;
 }
     main {
-        padding:20%
+
+     
+
     }
     footer {
         text-align: center;
@@ -63,4 +72,36 @@
         color: white;
     }
 </style>
-<style></style>
+<style>
+    .diamond-grid {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .row {
+        display: flex;
+        justify-content: center;
+        margin-top: -100px;   /* pulls rows together so vertical spacing = 100px, half the diamond height */
+    }
+
+    .row:first-child {
+        margin-top: 0;
+    }
+
+    .diamond {
+        width: 200px;
+        height: 200px;
+        flex: 0 0 auto;
+        clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+        overflow: hidden;
+    }
+
+    .diamond a,
+    .diamond img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+</style>
